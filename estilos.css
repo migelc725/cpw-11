@@ -4,18 +4,13 @@ body {
     color: #29262e;
     font-family: Arial, sans-serif;
     margin: 0;
-    line-height: 1.6;
 }
 
-header {
+header, footer {
     background-color: #301044;
     color: white;
     text-align: center;
-    padding: 30px;
-}
-
-header h1 {
-    color: white;
+    padding: 20px;
 }
 
 nav {
@@ -37,7 +32,7 @@ nav a:hover {
 main {
     max-width: 1000px;
     margin: 30px auto;
-    padding: 25px;
+    padding: 20px;
     background-color: white;
 }
 
@@ -47,28 +42,14 @@ h2, h3 {
 
 h2 {
     border-bottom: 2px solid #77717f;
-    padding-bottom: 8px;
 }
 
-
 .cartao {
-    background-color: white;
-    color: #331547;
-    padding: 20px;
-    border: 1px solid #5b5563;
+    background-color: #f5f0f8;
+    padding: 15px;
     margin-bottom: 20px;
     border-radius: 8px;
 }
-
-.cartao h3 {
-    color: #d5c4e5;
-    margin-top: 0;
-}
-
-.cartao p {
-    margin-bottom: 0;
-}
-
 
 a {
     color: #503363;
@@ -97,33 +78,19 @@ th {
 input, select, textarea {
     width: 100%;
     padding: 10px;
-    margin: 6px 0 15px;
-    box-sizing: border-box;
+    margin-bottom: 15px;
 }
 
 button, input[type="submit"] {
     background-color: #301044;
     color: white;
-    padding: 12px 20px;
+    padding: 10px;
     border: none;
-    cursor: pointer;
-}
-
-footer {
-    background-color: #29262e;
-    color: white;
-    text-align: center;
-    padding: 20px;
 }
 
 @media (max-width: 650px) {
     main {
-        margin: 15px;
-        padding: 15px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
+        margin: 10px;
+        padding: 10px;
     }
 }
