@@ -1,4 +1,3 @@
-
 body {
     background-color: #eeeef1;
     color: #29262e;
@@ -6,7 +5,8 @@ body {
     margin: 0;
 }
 
-header, footer {
+header,
+footer {
     background-color: #301044;
     color: white;
     text-align: center;
@@ -17,6 +17,14 @@ nav {
     background-color: #29262e;
     text-align: center;
     padding: 15px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
 }
 
 nav a {
@@ -36,7 +44,8 @@ main {
     background-color: white;
 }
 
-h2, h3 {
+h2,
+h3 {
     color: #503363;
 }
 
@@ -65,7 +74,8 @@ table {
     border-collapse: collapse;
 }
 
-th, td {
+th,
+td {
     border: 1px solid #ccc;
     padding: 10px;
 }
@@ -75,22 +85,50 @@ th {
     color: white;
 }
 
-input, select, textarea {
+input,
+select,
+textarea {
     width: 100%;
     padding: 10px;
     margin-bottom: 15px;
 }
 
-button, input[type="submit"] {
+button,
+input[type="submit"] {
     background-color: #301044;
     color: white;
     padding: 10px;
     border: none;
 }
 
-@media (max-width: 650px) {
+@media (max-width: 700px) {
     main {
         margin: 10px;
         padding: 10px;
     }
+}
+
+.sessao {
+    display: flex;
+    flex-direction: row;
+    margin-top: 15px;
+    gap: 24px;
+}
+
+.sessao-info {
+    flex: 2 1 200px;
+}
+
+.sessao-material {
+    flex: 1 1 200px;
+}
+
+.sessao-info,
+.sessao-material {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    border: 2px solid #503363;
+    background-color: #f5f0f8;
+    padding: 15px;
+    border-radius: 8px;
 }
