@@ -1,0 +1,26 @@
+body {
+    background-color: #eeeef1;
+    color: #29262e;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #503363;
+}
+
+h2 {
+    color: #503363;
+}
+
+.card {
+    background-color: #f5f0f8;
+    border: 1px solid #77717f;
+}
+
+.card-title {
+    color: #503363;
+}
+
+.card-text {
+    color: #29262e;
+}
